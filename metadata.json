@@ -1,0 +1,5 @@
+{
+  "name": "Mark My Words",
+  "description": "Convert PDF, Word, Excel, PPT, and Images into clean Markdown documentation using Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
